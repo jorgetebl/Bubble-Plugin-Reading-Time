@@ -1,0 +1,12 @@
+{
+    "categories": {
+        "0": "content",
+        "1": "utilities"
+    },
+    "description": "## Reading Time Estimator\n\nCalculate and display estimated reading time for any text content - just like Medium!\n\n## Features\n- Automatic reading time calculation\n- Customizable words per minute (WPM)\n- Multiple display formats\n- Updates dynamically\n- Lightweight and fast\n\n## Use Cases\n- Blog posts\n- Articles\n- Documentation\n- News sites\n- Educational content",
+    "license": "commercial",
+    "name": "Reading Time Estimator",
+    "plugin_instructions": "## Quick Start\n1. Add the Reading Time element\n2. Connect your text content\n3. Customize the display format\n4. Reading time calculates automatically"
+}
+
+

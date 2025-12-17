@@ -1,0 +1,134 @@
+{
+    "add_hover_pressed": false,
+    "add_is_visible": true,
+    "can_fit_height": true,
+    "can_fit_width": true,
+    "category": "visual elements",
+    "default_dim": {
+        "height": 30,
+        "width": 150
+    },
+    "display": "Reading Time",
+    "events": {},
+    "fields": {
+        "AAD": {
+            "caption": "Text Content",
+            "doc": "The text to calculate reading time for",
+            "editor": "DynamicValue",
+            "long_text": true,
+            "name": "text_content",
+            "rank": 0,
+            "value": "text"
+        },
+        "AAE": {
+            "caption": "Words Per Minute",
+            "default_val": 200,
+            "doc": "Average reading speed (default: 200 WPM)",
+            "editor": "DynamicValue",
+            "name": "words_per_minute",
+            "optional": true,
+            "rank": 1,
+            "value": "number"
+        },
+        "AAF": {
+            "caption": "Display Format",
+            "default_val": "minutes",
+            "doc": "How to display the reading time",
+            "editor": "Dropdown",
+            "name": "display_format",
+            "optional": true,
+            "options": "minutes, short, long, custom",
+            "rank": 2
+        },
+        "AAG": {
+            "caption": "Custom Format",
+            "default_val": "{minutes} min read",
+            "doc": "Custom format string. Use {minutes}, {seconds}, {words}",
+            "editor": "DynamicValue",
+            "name": "custom_format",
+            "optional": true,
+            "rank": 3,
+            "value": "text"
+        },
+        "AAH": {
+            "caption": "Show Icon",
+            "default_val": true,
+            "doc": "Show clock icon before reading time",
+            "editor": "DynamicValue",
+            "name": "show_icon",
+            "optional": true,
+            "rank": 4,
+            "value": "boolean"
+        },
+        "AAI": {
+            "caption": "Text Color",
+            "default_val": "rgba(107,114,128,1)",
+            "doc": "Color of the reading time text",
+            "editor": "Color",
+            "in_style": true,
+            "name": "text_color",
+            "optional": true,
+            "rank": 5
+        },
+        "AAJ": {
+            "caption": "Font Size",
+            "default_val": 14,
+            "doc": "Font size in pixels",
+            "editor": "DynamicValue",
+            "name": "font_size",
+            "optional": true,
+            "rank": 6,
+            "value": "number"
+        }
+    },
+    "icon": "ion-clock",
+    "platform_type": "web",
+    "property_applications": {
+        "Background": true,
+        "Border": true,
+        "Font": true,
+        "MinWidth": true,
+        "Padding": true,
+        "resizable": true
+    },
+    "states": {
+        "AAK": {
+            "caption": "Reading Time (minutes)",
+            "doc": "Estimated reading time in minutes",
+            "initialization_code": {
+                "fn": "function(properties, context) {\nreturn 0;\n}"
+            },
+            "name": "reading_time_minutes",
+            "value": "number"
+        },
+        "AAL": {
+            "caption": "Reading Time (seconds)",
+            "doc": "Estimated reading time in seconds",
+            "initialization_code": {
+                "fn": "function(properties, context) {\nreturn 0;\n}"
+            },
+            "name": "reading_time_seconds",
+            "value": "number"
+        },
+        "AAM": {
+            "caption": "Word Count",
+            "doc": "Total number of words",
+            "initialization_code": {
+                "fn": "function(properties, context) {\nreturn 0;\n}"
+            },
+            "name": "word_count",
+            "value": "number"
+        },
+        "AAN": {
+            "caption": "Formatted Time",
+            "doc": "Formatted reading time string",
+            "initialization_code": {
+                "fn": "function(properties, context) {\nreturn '0 min read';\n}"
+            },
+            "name": "formatted_time",
+            "value": "text"
+        }
+    }
+}
+
+
